@@ -1,0 +1,46 @@
+BAICON · RECURSO DA CIDADE RP
+=============================
+
+Este recurso liga o seu servidor FiveM ao bot Baicon do Discord.
+O que ele faz:
+  - confere quem pode entrar (whitelist, cargos, banimentos, manutenção e vagas reservadas)
+  - manda quem está na cidade a cada 15 segundos (status ao vivo, horas, contador e cargo "Na cidade")
+  - dá os grupos do jogo pelos cargos do Discord (add_principal)
+  - recebe os avisos, expulsões e banimentos feitos pelo Discord ou pelo site
+  - manda os logs do servidor para os canais escolhidos no site
+
+INSTALAR
+--------
+1. Copie a pasta "baicon" para dentro da pasta "resources" do servidor.
+2. No server.cfg, adicione as linhas:
+       ensure baicon
+       add_ace resource.baicon command.add_principal allow
+       add_ace resource.baicon command.remove_principal allow
+   (as duas linhas add_ace deixam o recurso dar e tirar os grupos dos cargos; sem elas o resto funciona)
+3. Reinicie o servidor (ou, no console: refresh e depois ensure baicon).
+4. No console aparece "[baicon] Conectado ao Baicon". No site (Cidade RP → Conexão) a cidade fica online.
+
+IMPORTANTE
+----------
+- O config.lua tem a chave da sua cidade. Não mande esse arquivo para ninguém.
+  Vazou? No site, gere uma chave nova e baixe o recurso de novo.
+- O jogador precisa estar com o Discord aberto no PC para o FiveM saber quem ele é.
+- Os grupos dados pelo Baicon (cargo → grupo) saem quando a pessoa sai da cidade.
+  Não repita no server.cfg o mesmo grupo para as mesmas pessoas.
+- Se o bot não responder na hora da entrada, vale o que foi escolhido no site
+  ("Se o bot não responder": deixar entrar ou barrar).
+
+LOGS DO SERVIDOR (em qualquer recurso, lado do servidor)
+--------------------------------------------------------
+    exports.baicon:Log('mortes', 'Fulano matou Ciclano', { arma = 'Pistola', lugar = 'Praça' })
+    TriggerEvent('baicon:log', 'dinheiro', 'Fulano sacou R$ 5.000')
+
+O primeiro valor é o tipo do log. No site (Cidade RP → Logs do servidor) você escolhe o canal de cada tipo.
+
+OUTRAS FUNÇÕES
+--------------
+    exports.baicon:GetDiscord(source)   -- ID do Discord do jogador (ou nil)
+    exports.baicon:IsConnected()        -- o bot está respondendo?
+    AddEventHandler('baicon:action', function(action) end)   -- ações vindas do Discord
+
+No console do servidor, digite "baicon" para ver se está conectado.

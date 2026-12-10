@@ -1,0 +1,690 @@
+[
+  {
+    "key": "logo",
+    "name": "bc_logo",
+    "label": "Baicon",
+    "category": "Marca",
+    "color": "#d4ff3f",
+    "fallback": "🅱️"
+  },
+  {
+    "key": "coin",
+    "name": "bc_coin",
+    "label": "Moeda",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "🪙"
+  },
+  {
+    "key": "ban",
+    "name": "bc_ban",
+    "label": "Banimento",
+    "category": "Moderação",
+    "color": "#ff5a4e",
+    "fallback": "🔨"
+  },
+  {
+    "key": "unban",
+    "name": "bc_unban",
+    "label": "Desbanimento",
+    "category": "Moderação",
+    "color": "#5ee08b",
+    "fallback": "🔓"
+  },
+  {
+    "key": "kick",
+    "name": "bc_kick",
+    "label": "Expulsão",
+    "category": "Moderação",
+    "color": "#ff5a4e",
+    "fallback": "👢"
+  },
+  {
+    "key": "timeout",
+    "name": "bc_timeout",
+    "label": "Castigo",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "⏳"
+  },
+  {
+    "key": "untimeout",
+    "name": "bc_untimeout",
+    "label": "Fim do castigo",
+    "category": "Moderação",
+    "color": "#5ee08b",
+    "fallback": "✅"
+  },
+  {
+    "key": "mute",
+    "name": "bc_mute",
+    "label": "Mute",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "🔇"
+  },
+  {
+    "key": "unmute",
+    "name": "bc_unmute",
+    "label": "Desmute",
+    "category": "Moderação",
+    "color": "#5ee08b",
+    "fallback": "🔊"
+  },
+  {
+    "key": "mutecall",
+    "name": "bc_mutecall",
+    "label": "Mute em call",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "🎙️"
+  },
+  {
+    "key": "warn",
+    "name": "bc_warn",
+    "label": "Alerta",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "📢"
+  },
+  {
+    "key": "advertence",
+    "name": "bc_advertence",
+    "label": "Advertência",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "⚠️"
+  },
+  {
+    "key": "lock",
+    "name": "bc_lock",
+    "label": "Trancado",
+    "category": "Moderação",
+    "color": "#ffc53d",
+    "fallback": "🔒"
+  },
+  {
+    "key": "unlock",
+    "name": "bc_unlock",
+    "label": "Destrancado",
+    "category": "Moderação",
+    "color": "#5ee08b",
+    "fallback": "🔓"
+  },
+  {
+    "key": "nuke",
+    "name": "bc_nuke",
+    "label": "Nuke",
+    "category": "Moderação",
+    "color": "#ff5a4e",
+    "fallback": "💣"
+  },
+  {
+    "key": "clear",
+    "name": "bc_clear",
+    "label": "Limpeza",
+    "category": "Moderação",
+    "color": "#efe9dc",
+    "fallback": "🧹"
+  },
+  {
+    "key": "roles",
+    "name": "bc_roles",
+    "label": "Cargos",
+    "category": "Moderação",
+    "color": "#efe9dc",
+    "fallback": "🎭"
+  },
+  {
+    "key": "shield",
+    "name": "bc_shield",
+    "label": "Proteção",
+    "category": "Proteção",
+    "color": "#d4ff3f",
+    "fallback": "🛡️"
+  },
+  {
+    "key": "raid",
+    "name": "bc_raid",
+    "label": "Anti-raid",
+    "category": "Proteção",
+    "color": "#ff5a4e",
+    "fallback": "🚨"
+  },
+  {
+    "key": "antinuke",
+    "name": "bc_antinuke",
+    "label": "Anti-nuke",
+    "category": "Proteção",
+    "color": "#ff5a4e",
+    "fallback": "☢️"
+  },
+  {
+    "key": "captcha",
+    "name": "bc_captcha",
+    "label": "Captcha",
+    "category": "Proteção",
+    "color": "#d4ff3f",
+    "fallback": "🤖"
+  },
+  {
+    "key": "quarantine",
+    "name": "bc_quarantine",
+    "label": "Quarentena",
+    "category": "Proteção",
+    "color": "#ffc53d",
+    "fallback": "☣️"
+  },
+  {
+    "key": "automod",
+    "name": "bc_automod",
+    "label": "AutoMod",
+    "category": "Proteção",
+    "color": "#d4ff3f",
+    "fallback": "🤖"
+  },
+  {
+    "key": "lockdown",
+    "name": "bc_lockdown",
+    "label": "Lockdown",
+    "category": "Proteção",
+    "color": "#ff5a4e",
+    "fallback": "🔒"
+  },
+  {
+    "key": "scan",
+    "name": "bc_scan",
+    "label": "Scan",
+    "category": "Proteção",
+    "color": "#d4ff3f",
+    "fallback": "🔎"
+  },
+  {
+    "key": "ok",
+    "name": "bc_ok",
+    "label": "Sucesso",
+    "category": "Status",
+    "color": "#5ee08b",
+    "fallback": "✅"
+  },
+  {
+    "key": "error",
+    "name": "bc_error",
+    "label": "Erro",
+    "category": "Status",
+    "color": "#ff5a4e",
+    "fallback": "❌"
+  },
+  {
+    "key": "info",
+    "name": "bc_info",
+    "label": "Info",
+    "category": "Status",
+    "color": "#efe9dc",
+    "fallback": "ℹ️"
+  },
+  {
+    "key": "alert",
+    "name": "bc_alert",
+    "label": "Atenção",
+    "category": "Status",
+    "color": "#ffc53d",
+    "fallback": "⚠️"
+  },
+  {
+    "key": "time",
+    "name": "bc_time",
+    "label": "Tempo",
+    "category": "Status",
+    "color": "#efe9dc",
+    "fallback": "⏱️"
+  },
+  {
+    "key": "ping",
+    "name": "bc_ping",
+    "label": "Latência",
+    "category": "Status",
+    "color": "#d4ff3f",
+    "fallback": "📡"
+  },
+  {
+    "key": "wallet",
+    "name": "bc_wallet",
+    "label": "Carteira",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "💰"
+  },
+  {
+    "key": "bank",
+    "name": "bc_bank",
+    "label": "Banco",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "🏦"
+  },
+  {
+    "key": "daily",
+    "name": "bc_daily",
+    "label": "Daily",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "🎁"
+  },
+  {
+    "key": "work",
+    "name": "bc_work",
+    "label": "Trabalho",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "💼"
+  },
+  {
+    "key": "store",
+    "name": "bc_store",
+    "label": "Loja",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "🛒"
+  },
+  {
+    "key": "rank",
+    "name": "bc_rank",
+    "label": "Ranking",
+    "category": "Economia",
+    "color": "#ffc53d",
+    "fallback": "🏆"
+  },
+  {
+    "key": "transfer",
+    "name": "bc_transfer",
+    "label": "Transferência",
+    "category": "Economia",
+    "color": "#d4ff3f",
+    "fallback": "💸"
+  },
+  {
+    "key": "vip",
+    "name": "bc_vip",
+    "label": "VIP",
+    "category": "VIP & Social",
+    "color": "#ff7ab6",
+    "fallback": "💎"
+  },
+  {
+    "key": "crown",
+    "name": "bc_crown",
+    "label": "Primeira dama",
+    "category": "VIP & Social",
+    "color": "#ffc53d",
+    "fallback": "👑"
+  },
+  {
+    "key": "heart",
+    "name": "bc_heart",
+    "label": "Tellonym",
+    "category": "VIP & Social",
+    "color": "#ff7ab6",
+    "fallback": "💌"
+  },
+  {
+    "key": "rep",
+    "name": "bc_rep",
+    "label": "Reputação",
+    "category": "VIP & Social",
+    "color": "#ffc53d",
+    "fallback": "⭐"
+  },
+  {
+    "key": "profile",
+    "name": "bc_profile",
+    "label": "Perfil",
+    "category": "VIP & Social",
+    "color": "#efe9dc",
+    "fallback": "👤"
+  },
+  {
+    "key": "family",
+    "name": "bc_family",
+    "label": "Família",
+    "category": "VIP & Social",
+    "color": "#ff7ab6",
+    "fallback": "👨‍👩‍👧"
+  },
+  {
+    "key": "camera",
+    "name": "bc_camera",
+    "label": "Câmera",
+    "category": "VIP & Social",
+    "color": "#ff7ab6",
+    "fallback": "📸"
+  },
+  {
+    "key": "avatar",
+    "name": "bc_avatar",
+    "label": "Avatar",
+    "category": "VIP & Social",
+    "color": "#efe9dc",
+    "fallback": "🖼️"
+  },
+  {
+    "key": "register",
+    "name": "bc_register",
+    "label": "Registro",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "📝"
+  },
+  {
+    "key": "recruit",
+    "name": "bc_recruit",
+    "label": "Recrutamento",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "🧲"
+  },
+  {
+    "key": "migrate",
+    "name": "bc_migrate",
+    "label": "Migração",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "🚚"
+  },
+  {
+    "key": "verify",
+    "name": "bc_verify",
+    "label": "Verificação",
+    "category": "Staff",
+    "color": "#5ee08b",
+    "fallback": "✅"
+  },
+  {
+    "key": "mov",
+    "name": "bc_mov",
+    "label": "Movimentação",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "📈"
+  },
+  {
+    "key": "voice",
+    "name": "bc_voice",
+    "label": "Call",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "🎙️"
+  },
+  {
+    "key": "chat",
+    "name": "bc_chat",
+    "label": "Mensagens",
+    "category": "Staff",
+    "color": "#efe9dc",
+    "fallback": "💬"
+  },
+  {
+    "key": "points",
+    "name": "bc_points",
+    "label": "Pontos",
+    "category": "Staff",
+    "color": "#d4ff3f",
+    "fallback": "⭐"
+  },
+  {
+    "key": "announce",
+    "name": "bc_announce",
+    "label": "Anúncio",
+    "category": "Utilitários",
+    "color": "#d4ff3f",
+    "fallback": "📣"
+  },
+  {
+    "key": "partner",
+    "name": "bc_partner",
+    "label": "Parceria",
+    "category": "Utilitários",
+    "color": "#d4ff3f",
+    "fallback": "🤝"
+  },
+  {
+    "key": "poll",
+    "name": "bc_poll",
+    "label": "Enquete",
+    "category": "Utilitários",
+    "color": "#d4ff3f",
+    "fallback": "🗳️"
+  },
+  {
+    "key": "palette",
+    "name": "bc_palette",
+    "label": "Aparência",
+    "category": "Utilitários",
+    "color": "#d4ff3f",
+    "fallback": "🎨"
+  },
+  {
+    "key": "settings",
+    "name": "bc_settings",
+    "label": "Configurações",
+    "category": "Utilitários",
+    "color": "#efe9dc",
+    "fallback": "⚙️"
+  },
+  {
+    "key": "link",
+    "name": "bc_link",
+    "label": "Link",
+    "category": "Utilitários",
+    "color": "#efe9dc",
+    "fallback": "🔗"
+  },
+  {
+    "key": "reply",
+    "name": "bc_reply",
+    "label": "Responder",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "💬"
+  },
+  {
+    "key": "mailbox",
+    "name": "bc_mailbox",
+    "label": "Enviar",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "📮"
+  },
+  {
+    "key": "flag",
+    "name": "bc_flag",
+    "label": "Denunciar",
+    "category": "Botões",
+    "color": "#ff5a4e",
+    "fallback": "🚩"
+  },
+  {
+    "key": "cancel",
+    "name": "bc_cancel",
+    "label": "Cancelar",
+    "category": "Botões",
+    "color": "#ff5a4e",
+    "fallback": "✖️"
+  },
+  {
+    "key": "prev",
+    "name": "bc_prev",
+    "label": "Anterior",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "⬅️"
+  },
+  {
+    "key": "next",
+    "name": "bc_next",
+    "label": "Próximo",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "➡️"
+  },
+  {
+    "key": "dashboard",
+    "name": "bc_dashboard",
+    "label": "Painel",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "🧭"
+  },
+  {
+    "key": "plus",
+    "name": "bc_plus",
+    "label": "Adicionar",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "➕"
+  },
+  {
+    "key": "support",
+    "name": "bc_support",
+    "label": "Suporte",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "🛟"
+  },
+  {
+    "key": "home",
+    "name": "bc_home",
+    "label": "Início",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "🏠"
+  },
+  {
+    "key": "globe",
+    "name": "bc_globe",
+    "label": "Global",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "🌐"
+  },
+  {
+    "key": "banner",
+    "name": "bc_banner",
+    "label": "Banner",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "🎏"
+  },
+  {
+    "key": "edit",
+    "name": "bc_edit",
+    "label": "Editar",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "✏️"
+  },
+  {
+    "key": "channel",
+    "name": "bc_channel",
+    "label": "Canal de voz",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "🔊"
+  },
+  {
+    "key": "music",
+    "name": "bc_music",
+    "label": "Música",
+    "category": "Botões",
+    "color": "#ff7ab6",
+    "fallback": "🎵"
+  },
+  {
+    "key": "play",
+    "name": "bc_play",
+    "label": "Vídeo",
+    "category": "Botões",
+    "color": "#ff5a4e",
+    "fallback": "▶️"
+  },
+  {
+    "key": "at",
+    "name": "bc_at",
+    "label": "Perfil @",
+    "category": "Botões",
+    "color": "#efe9dc",
+    "fallback": "🐦"
+  },
+  {
+    "key": "gamepad",
+    "name": "bc_gamepad",
+    "label": "Jogos",
+    "category": "Botões",
+    "color": "#d4ff3f",
+    "fallback": "🎮"
+  },
+  {
+    "key": "discord",
+    "name": "bc_discord",
+    "label": "Discord",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "💬"
+  },
+  {
+    "key": "instagram",
+    "name": "bc_instagram",
+    "label": "Instagram",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "📸"
+  },
+  {
+    "key": "tiktok",
+    "name": "bc_tiktok",
+    "label": "TikTok",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "🎵"
+  },
+  {
+    "key": "xtwitter",
+    "name": "bc_xtwitter",
+    "label": "X / Twitter",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "🐦"
+  },
+  {
+    "key": "youtube",
+    "name": "bc_youtube",
+    "label": "YouTube",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "▶️"
+  },
+  {
+    "key": "twitch",
+    "name": "bc_twitch",
+    "label": "Twitch",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "🎮"
+  },
+  {
+    "key": "like",
+    "name": "bc_like",
+    "label": "Curtir",
+    "category": "Redes",
+    "color": "#efe9dc",
+    "fallback": "🤍"
+  },
+  {
+    "key": "liked",
+    "name": "bc_liked",
+    "label": "Curtido",
+    "category": "Redes",
+    "color": "#ff7ab6",
+    "fallback": "❤️"
+  }
+]

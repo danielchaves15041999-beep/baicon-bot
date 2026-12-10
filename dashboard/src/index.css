@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+/* ── Identidade Baicon: preto quente, creme e verde-limão. Cantos retos, sombras duras. ── */
+@theme {
+  --font-sans: "Archivo", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", monospace;
+
+  --color-bg: #0d0d0c;
+  --color-surface: #141413;
+  --color-surface-2: #1b1b19;
+  --color-surface-3: #252521;
+  --color-line: #2b2b27;
+  --color-line-2: #3d3d37;
+  --color-muted: #8d897e;
+  --color-soft: #cfc9bb;
+  --color-paper: #efe9dc;
+  --color-ink: #0d0d0c;
+  --color-brand: #d4ff3f;
+  --color-brand-2: #d4ff3f;
+  --color-brand-3: #ff6b3d;
+  --color-ok: #5ee08b;
+  --color-warn: #ffc53d;
+  --color-bad: #ff5a4e;
+  --color-blurple: #5865f2;
+
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 5px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+  --radius-3xl: 10px;
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-marquee-rev: marquee-rev 44s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marquee-rev {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-brand);
+  color: var(--color-ink);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-2) transparent;
+}
+
+/* títulos largos (Archivo Expanded) */
+.display {
+  font-stretch: 125%;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* compatibilidade com classes antigas — agora sem degradê nem vidro */
+.text-gradient {
+  color: var(--color-brand);
+}
+.glass {
+  background: var(--color-bg);
+}
+
+.shadow-hard {
+  box-shadow: 4px 4px 0 0 var(--color-brand);
+}
+.shadow-hard-paper {
+  box-shadow: 4px 4px 0 0 var(--color-paper);
+}
+
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-paper);
+}
+
+/* textura de grão por cima de tudo */
+.grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+}
+
+/* linhas tracejadas tipo "recibo" */
+.dash-x {
+  background-image: linear-gradient(to right, var(--color-line-2) 50%, transparent 0);
+  background-size: 10px 1px;
+  background-repeat: repeat-x;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.ring-brand {
+  box-shadow: 4px 4px 0 0 var(--color-brand);
+}
+
+input[type="color"] {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  padding: 0;
+  background: none;
+}
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+input[type="color"]::-webkit-color-swatch {
+  border: 1px solid var(--color-line-2);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

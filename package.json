@@ -1,0 +1,30 @@
+{
+  "name": "nexa-bot",
+  "private": true,
+  "version": "1.0.0-beta",
+  "description": "Bot de Discord completo (moderação, staff, VIP, economia, social) com dashboard animada.",
+  "type": "module",
+  "workspaces": [
+    "bot",
+    "dashboard"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n bot,web -c magenta,cyan \"npm run dev -w bot\" \"npm run dev -w dashboard\"",
+    "build": "npm run build -w dashboard",
+    "start": "npm run start -w bot",
+    "deploy": "npm run deploy -w bot",
+    "publicar": "npm run build -w dashboard && wrangler pages deploy --cwd cloudflare/pages --branch main --commit-dirty=true",
+    "publicar:worker": "wrangler deploy --cwd cloudflare/api-worker",
+    "tunel": "wrangler tunnel run baicon"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "concurrently": "^9.2.1",
+    "lucide-static": "^1.85.0",
+    "simple-icons": "^16.39.0",
+    "wrangler": "^4.170.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

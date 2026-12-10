@@ -1,0 +1,112 @@
+[
+  {
+    "id": "2026-12-09-ticket-motivo",
+    "date": "2026-12-09T15:00",
+    "title": "Ticket sem formulário, se você quiser",
+    "intro": "Nova chave \"Pedir o motivo ao abrir\" no site, na página Tickets, em Tipos de ticket.",
+    "items": [
+      { "type": "novo", "text": "Ligada, quem abre o ticket responde as perguntas do tipo antes do canal ser criado" },
+      { "type": "novo", "text": "Desligada, o ticket abre direto: escolheu o tipo, o canal já aparece" },
+      { "type": "melhoria", "text": "As perguntas ficam guardadas e voltam quando você liga de novo" }
+    ]
+  },
+  {
+    "id": "2026-12-07-cidade-rp",
+    "date": "2026-12-07T16:00",
+    "title": "Cidade RP para servidores FiveM",
+    "intro": "Novo recurso extra para donos de cidade: o dono do bot libera por servidor, e aí aparece o grupo \"Cidade RP\" no painel.",
+    "items": [
+      { "type": "novo", "text": "Liga o servidor FiveM ao bot pelo recurso baicon, baixado no painel já com o endereço e a chave da cidade" },
+      { "type": "novo", "text": "Você escolhe quem entra na cidade: todo mundo, quem está no Discord, quem tem whitelist aprovada ou quem tem um cargo. Tem vagas reservadas para a equipe e modo manutenção" },
+      { "type": "novo", "text": "Whitelist com perguntas no Discord, em partes. Aprova sozinha pela nota mínima ou manda a ficha para a equipe aprovar ou recusar pelos botões" },
+      { "type": "novo", "text": "Status ao vivo que se atualiza sozinho, aviso quando a cidade abre ou cai, contador no canal de voz e aviso antes de cada reinício, no Discord e dentro do jogo" },
+      { "type": "novo", "text": "Horas e ranking de cada jogador, banimento pelo Discord e pela licença do FiveM, e expulsão pelo Discord" },
+      { "type": "novo", "text": "Os logs dos scripts da cidade vão para canais do Discord, e os cargos do Discord viram grupos dentro do jogo" },
+      { "type": "melhoria", "text": "/cidade traz status, jogador, ranking, whitelist, banir, expulsar, anunciar e manutenção. Cards, botões e emojis são editáveis no painel" }
+    ]
+  },
+  {
+    "id": "2026-12-06-draft-capitaes",
+    "date": "2026-12-06T01:00",
+    "title": "Capitães no draft de LoL",
+    "intro": "Usou oposto1 e oposto2 no /draft? Os dois agora são os capitães.",
+    "items": [
+      { "type": "novo", "text": "A mensagem do draft ganha dois botões, Link do Time 1 e Link do Time 2, e cada um só abre para o capitão daquele time" },
+      { "type": "novo", "text": "Só os capitães dão Pronto, banem e escolhem; o resto do time combina na call e assiste" },
+      { "type": "melhoria", "text": "Os capitães aparecem com ⭐ no Discord e com a marca Capitão no site" },
+      { "type": "melhoria", "text": "Trocou ou sorteou os times de novo? O link de cada capitão continua valendo. Substituiu um capitão? Quem entra vira capitão e o link antigo para de funcionar" }
+    ]
+  },
+  {
+    "id": "2026-12-05-draft-lol",
+    "date": "2026-12-05T23:50",
+    "title": "Draft de League of Legends",
+    "intro": "Novo recurso extra: o dono do bot libera por servidor, e aí aparece a página \"Draft LoL\" no painel.",
+    "items": [
+      { "type": "novo", "text": "/draft pega os 10 da sua call, sorteia dois times de 5 e manda o link do draft no site" },
+      { "type": "novo", "text": "Faltou gente na call? O bot avisa e pede para escolher quem falta" },
+      { "type": "novo", "text": "Draft igual ao de torneio: 6 banimentos, 6 escolhas, 4 banimentos e 4 escolhas, com tempo para cada ação e todos os campeões" },
+      { "type": "novo", "text": "Série MD1, MD3 ou MD5, com troca de lado e modo fearless" },
+      { "type": "novo", "text": "Duplas sempre em times opostos (no painel ou na hora com oposto1 e oposto2)" },
+      { "type": "novo", "text": "Só quem começou o draft diz quem venceu, mexe nos times e encerra" },
+      { "type": "novo", "text": "Escolha no painel quais cargos podem usar /draft e um canal para os resultados" }
+    ]
+  },
+  {
+    "id": "2026-12-05-mensagens-ticket",
+    "date": "2026-12-05T23:00",
+    "title": "Mensagens do ticket do seu jeito",
+    "intro": "Nova parte \"Mensagens do ticket\" no site, na página Tickets.",
+    "items": [
+      { "type": "novo", "text": "Troque emoji, título, cor e coloque um texto a mais nos logs, na call, no fechamento, na DM e no log da nota" },
+      { "type": "novo", "text": "Variáveis {num}, {tipo}, {usuario}, {servidor}, {motivo} e {por} nos títulos e textos" },
+      { "type": "novo", "text": "DM de fechamento com imagem, pergunta da nota e texto da transcrição editáveis" },
+      { "type": "novo", "text": "Botões \"Entrar na call\" e \"Encerrar call\" com texto e emoji editáveis" },
+      { "type": "correcao", "text": "Logs não mostram mais \"# desconhecido\": quando o canal ou a call some, aparece o nome dele" },
+      { "type": "melhoria", "text": "Quando a call acaba, o aviso no ticket mostra quanto durou e tira os botões" }
+    ]
+  },
+  {
+    "id": "2026-12-05-avisos-somem",
+    "date": "2026-12-05T18:00",
+    "title": "Chat limpo depois de destrancar",
+    "intro": "Os avisos de proteção não ficam mais esquecidos no chat.",
+    "items": [
+      { "type": "melhoria", "text": "/lockdown, /lock, /raid, /slowmode e /quarentena: quando acaba, o aviso de começo é apagado sozinho" },
+      { "type": "melhoria", "text": "O aviso de fim (destrancado, encerrado…) some sozinho depois de 20 segundos" },
+      { "type": "melhoria", "text": "Também limpa quando o tempo acaba sozinho ou quando você desliga pelo site" },
+      { "type": "correcao", "text": "Mensagens de erro como \"o servidor já está trancado\" agora aparecem só para quem usou o comando" }
+    ]
+  },
+  {
+    "id": "2026-12-05-mensagens-v2",
+    "date": "2026-12-05T15:00",
+    "title": "Criador de mensagens e embeds",
+    "intro": "Nova página no site para montar mensagens bonitas e mandar em qualquer canal.",
+    "items": [
+      { "type": "novo", "text": "Textos, imagens, galerias, separadores e modelos prontos" },
+      { "type": "novo", "text": "Botões de link, de dar/tirar cargo, de resposta e menus de seleção" },
+      { "type": "novo", "text": "Editou no site? As mensagens já enviadas são atualizadas junto" },
+      { "type": "novo", "text": "Opção de apagar a mensagem sozinha depois de um tempo" }
+    ]
+  },
+  {
+    "id": "2026-12-05-boas-vindas",
+    "date": "2026-12-05T12:00",
+    "title": "Boas-vindas mais completas",
+    "items": [
+      { "type": "novo", "text": "Imagem de boas-vindas gerada com a foto e o nome do membro" },
+      { "type": "novo", "text": "Várias mensagens que se revezam e botões de link" },
+      { "type": "novo", "text": "Botão \"Dar boas-vindas\" para a galera receber quem chegou" },
+      { "type": "melhoria", "text": "Apagar a mensagem depois de um tempo e ignorar bots" }
+    ]
+  },
+  {
+    "id": "2026-12-05-ticket-call",
+    "date": "2026-12-05T09:00",
+    "title": "Call no ticket",
+    "items": [
+      { "type": "novo", "text": "Agora dá para abrir uma call de voz ligada ao ticket, para atender por voz" }
+    ]
+  }
+]
